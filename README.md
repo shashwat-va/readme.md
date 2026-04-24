@@ -1,7 +1,7 @@
 
 
-<h1 align="center">Hi, I'm Gauranshi Srivastava</h1>
-<h3 align="center">Aspiring Software Tester | MERN Developer | Tech Enthusiast </h3>
+<h1 align="center">Hi, I'm Shashwat Srivastava</h1>
+<h3 align="center">Aspiring Software Developer | MERN Developer | Tech Enthusiast </h3>
 <h3 align="center">Where others see bugs, I see opportunities to improve!</h3>
 
 ---
@@ -14,8 +14,7 @@
 - 📚 Strong foundation in **STLC**, **SDLC**, and **Bug Reporting**  
 - 🚀 Always eager to learn and explore **new technologies**  
 - 💡 **"Where others see bugs, I see opportunities to improve!"**  
-- 📩 **For inquiries, contact me at:** srivastavagauranshi40@gmail.com  
-
+- 📩 **For inquiries, contact me at:** shashwatsrivastava2005@gmail.com
 ---
 
 ## 🛠️ Tech Stack & Skills  
@@ -44,7 +43,7 @@
 ## 🌐 Connect With Me  
 <p align="left">
 
-<a href="mailto:srivastavagauranshi40@gmail.com">
+<a href="mailto: shashwatsrivastava2005@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
